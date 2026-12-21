@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KaryaHunian — Studio Renovasi & Bangun Rumah</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-[#F8F7F4] text-slate-900 antialiased selection:bg-emerald-700 selection:text-white">
+
+    <!-- Navbar -->
+    <header class="sticky top-0 z-50 bg-[#F8F7F4]/90 backdrop-blur-md border-b border-slate-200/80">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo -->
+                <a href="#" class="flex items-center gap-2.5 group">
+                    <div class="w-10 h-10 rounded-xl bg-emerald-900 text-amber-300 flex items-center justify-center shadow-sm group-hover:scale-105 transition">
+                        <i data-lucide="compass" class="w-5 h-5"></i>
+                    </div>
+                    <div class="leading-none">
+                        <span class="block font-extrabold text-lg tracking-tight text-slate-900">KaryaHunian</span>
+                        <span class="block text-[10px] font-semibold uppercase tracking-widest text-emerald-800">Renovasi & Interior</span>
+                    </div>
+                </a>
+
+                <!-- Menu Desktop -->
+                <nav class="hidden md:flex items-center gap-8 text-sm font-semibold text-slate-600">
+                    <a href="#beranda" class="hover:text-emerald-800 transition">Beranda</a>
+                    <a href="#proses" class="hover:text-emerald-800 transition">Cara Kerja</a>
+                    <a href="#layanan" class="hover:text-emerald-800 transition">Layanan</a>
+                    <a href="#galeri" class="hover:text-emerald-800 transition">Galeri</a>
+                    <a href="#kontak" class="bg-emerald-900 hover:bg-emerald-800 text-white px-5 py-2.5 rounded-full transition shadow-sm">
+                        Ajukan Konsultasi
+                    </a>
+                </nav>
+
+                <!-- Tombol Menu Mobile -->
+                <button id="menu-toggle" class="md:hidden p-2 rounded-lg text-slate-700 hover:bg-slate-200/70 transition" aria-label="Buka menu">
+                    <i data-lucide="menu" class="w-6 h-6"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Dropdown Mobile -->
+        <div id="mobile-nav" class="hidden md:hidden bg-white border-b border-slate-200 px-5 py-4 space-y-2 shadow-lg">
+            <a href="#beranda" class="block py-2 text-sm font-semibold text-slate-700 hover:text-emerald-800">Beranda</a>
+            <a href="#proses" class="block py-2 text-sm font-semibold text-slate-700 hover:text-emerald-800">Cara Kerja</a>
+            <a href="#layanan" class="block py-2 text-sm font-semibold text-slate-700 hover:text-emerald-800">Layanan</a>
+            <a href="#galeri" class="block py-2 text-sm font-semibold text-slate-700 hover:text-emerald-800">Galeri</a>
+            <a href="#kontak" class="block mt-2 text-center bg-emerald-900 text-white py-2.5 rounded-full text-sm font-semibold">Ajukan Konsultasi</a>
+        </div>
+    </header>
+
+    <!-- Asymmetric Split Hero -->
+    <section id="beranda" class="py-12 md:py-20">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+                <!-- Kiri: Teks -->
+                <div class="lg:col-span-6 space-y-6">
+                    <div class="inline-flex items-center gap-2 bg-emerald-100 text-emerald-900 px-4 py-1.5 rounded-full text-xs font-bold tracking-wide uppercase">
+                        <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
+                        <span>Perencanaan Matang, Hasil Presisi</span>
+                    </div>
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-slate-900 leading-[1.1] tracking-tight">
+                        Ubah Ruang Lama Menjadi Hunian <span class="text-emerald-800">Lebih Nyaman</span>
+                    </h1>
+                    <p class="text-slate-600 text-base sm:text-lg leading-relaxed max-w-xl">
+                        Kami membantu merancang dan mengeksekusi renovasi rumah tinggal, dapur, hingga interior dengan rincian anggaran tertulis dan pengawasan berkala.
+                    </p>
+                    <div class="flex flex-wrap gap-4 pt-2">
+                        <a href="#kontak" class="inline-flex items-center gap-2 bg-emerald-900 hover:bg-emerald-800 text-white font-semibold px-7 py-3.5 rounded-full transition shadow-md">
+                            <span>Mulai Diskusi Proyek</span>
+                            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        </a>
+                        <a href="#galeri" class="inline-flex items-center gap-2 bg-white hover:bg-slate-100 text-slate-800 border border-slate-300 font-semibold px-7 py-3.5 rounded-full transition">
+                            <span>Lihat Karya</span>
+                        </a>
+                    </div>
+
+                    <!-- Ringkasan Nilai -->
+                    <div class="grid grid-cols-3 gap-4 pt-6 border-t border-slate-200 max-w-md">
+                        <div>
+                            <p class="text-2xl font-extrabold text-emerald-900">120+</p>
+                            <p class="text-xs text-slate-500 font-medium">Ruang Dikerjakan</p>
+                        </div>
+                        <div>
+                            <p class="text-2xl font-extrabold text-emerald-900">RAB</p>
+                            <p class="text-xs text-slate-500 font-medium">Rinci & Tertulis</p>
+                        </div>
+                        <div>
+                            <p class="text-2xl font-extrabold text-emerald-900">Garansi</p>
+                            <p class="text-xs text-slate-500 font-medium">Masa Pemeliharaan</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kanan: Kolase Gambar -->
+                <div class="lg:col-span-6">
+                    <div class="relative">
+                        <div class="rounded-3xl overflow-hidden shadow-xl border-4 border-white aspect-[4/3]">
+                            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=80" alt="Interior Rumah Modern" class="w-full h-full object-cover">
+                        </div>
+                        <!-- Kartu Mengambang -->
+                        <div class="hidden sm:flex items-center gap-3 bg-white p-4 rounded-2xl shadow-lg border border-slate-100 absolute -bottom-6 -left-6">
+                            <div class="w-11 h-11 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center">
+                                <i data-lucide="check-circle-2" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <p class="text-sm font-bold text-slate-900">Laporan Progres Rutin</p>
+                                <p class="text-xs text-slate-500">Dokumentasi setiap tahapan</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tahapan Kerja (Timeline) -->
+    <section id="proses" class="py-20 bg-emerald-950 text-white mt-10">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-14">
+                <div>
+                    <span class="text-amber-300 text-xs font-bold uppercase tracking-widest">Alur Pengerjaan</span>
+                    <h2 class="text-3xl md:text-4xl font-extrabold mt-2">Empat Langkah Sederhana</h2>
+                </div>
+                <p class="text-emerald-200/80 text-sm max-w-md">Semua tahap dirancang transparan agar Anda mengetahui jadwal dan spesifikasi material sebelum pengerjaan dimulai.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-emerald-900/60 border border-emerald-800 rounded-2xl p-6">
+                    <span class="text-3xl font-extrabold text-amber-300/90">01</span>
+                    <h3 class="text-lg font-bold mt-3 mb-2">Konsultasi & Survei</h3>
+                    <p class="text-sm text-emerald-100/80 leading-relaxed">Diskusi kebutuhan ruang, gaya desain, serta pengukuran kondisi lokasi.</p>
+                </div>
+                <div class="bg-emerald-900/60 border border-emerald-800 rounded-2xl p-6">
+                    <span class="text-3xl font-extrabold text-amber-300/90">02</span>
+                    <h3 class="text-lg font-bold mt-3 mb-2">Konsep & RAB</h3>
+                    <p class="text-sm text-emerald-100/80 leading-relaxed">Penyusunan denah, visualisasi desain, dan rincian anggaran biaya transparan.</p>
+                </div>
+                <div class="bg-emerald-900/60 border border-emerald-800 rounded-2xl p-6">
+                    <span class="text-3xl font-extrabold text-amber-300/90">03</span>
+                    <h3 class="text-lg font-bold mt-3 mb-2">Eksekusi Lapangan</h3>
+                    <p class="text-sm text-emerald-100/80 leading-relaxed">Pengerjaan oleh tim berpengalaman dengan jadwal terpantau per minggu.</p>
+                </div>
+                <div class="bg-emerald-900/60 border border-emerald-800 rounded-2xl p-6">
+                    <span class="text-3xl font-extrabold text-amber-300/90">04</span>
+                    <h3 class="text-lg font-bold mt-3 mb-2">Serah Terima</h3>
+                    <p class="text-sm text-emerald-100/80 leading-relaxed">Pemeriksaan detail akhir bersama pemilik rumah dan masa pemeliharaan.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Layanan (Bento Grid) -->
+    <section id="layanan" class="py-20">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-emerald-800 text-xs font-bold uppercase tracking-widest">Cakupan Pekerjaan</span>
+                <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 mt-2">Layanan Utama Kami</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Card Besar -->
+                <div class="md:col-span-2 bg-white rounded-3xl p-8 border border-slate-200/80 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-2xl bg-emerald-100 text-emerald-900 flex items-center justify-center mb-5">
+                            <i data-lucide="building-2" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-slate-900 mb-2">Renovasi Total & Penambahan Ruang</h3>
+                        <p class="text-slate-600 leading-relaxed max-w-xl">Mulai dari perombakan struktur, peninggian plafon, penambahan lantai dua, hingga pembaruan fasad agar tampilan rumah terasa seperti baru.</p>
+                    </div>
+                </div>
+
+                <!-- Card Standar -->
+                <div class="bg-white rounded-3xl p-8 border border-slate-200/80 shadow-sm hover:shadow-md transition">
+                    <div class="w-12 h-12 rounded-2xl bg-amber-100 text-amber-800 flex items-center justify-center mb-5">
+                        <i data-lucide="chef-hat" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">Dapur & Kitchen Set</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">Penataan alur masak yang efisien dengan kabinet custom, backsplash, dan pencahayaan hangat.</p>
+                </div>
+
+                <!-- Card Standar -->
+                <div class="bg-white rounded-3xl p-8 border border-slate-200/80 shadow-sm hover:shadow-md transition">
+                    <div class="w-12 h-12 rounded-2xl bg-emerald-100 text-emerald-900 flex items-center justify-center mb-5">
+                        <i data-lucide="bath" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">Kamar Mandi Modern</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">Penggantian keramik, pelapis anti bocor, pemisahan area basah-kering, dan instalasi sanitari.</p>
+                </div>
+
+                <!-- Card Besar -->
+                <div class="md:col-span-2 bg-white rounded-3xl p-8 border border-slate-200/80 shadow-sm hover:shadow-md transition">
+                    <div class="w-12 h-12 rounded-2xl bg-amber-100 text-amber-800 flex items-center justify-center mb-5">
+                        <i data-lucide="sofa" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-slate-900 mb-2">Desain Interior & Furnitur Custom</h3>
+                    <p class="text-slate-600 leading-relaxed max-w-xl">Pembuatan lemari tanam, backdrop TV, partisi ruang, dan penataan warna agar setiap sudut ruangan memiliki fungsi dan karakter yang selaras.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galeri Proyek -->
+    <section id="galeri" class="py-20 bg-white border-y border-slate-200/80">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-12">
+                <div>
+                    <span class="text-emerald-800 text-xs font-bold uppercase tracking-widest">Inspirasi</span>
+                    <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 mt-2">Galeri Hasil Pengerjaan</h2>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <figure class="group rounded-2xl overflow-hidden bg-slate-100 border border-slate-200">
+                    <div class="aspect-[4/3] overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=900&q=80" alt="Renovasi Eksterior" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    </div>
+                    <figcaption class="p-5 bg-white">
+                        <p class="text-xs font-bold uppercase tracking-wider text-emerald-800">Eksterior & Taman</p>
+                        <p class="font-bold text-slate-900 mt-1">Pembaruan Fasad & Teras</p>
+                    </figcaption>
+                </figure>
+
+                <figure class="group rounded-2xl overflow-hidden bg-slate-100 border border-slate-200">
+                    <div class="aspect-[4/3] overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=900&q=80" alt="Dapur Minimalis" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    </div>
+                    <figcaption class="p-5 bg-white">
+                        <p class="text-xs font-bold uppercase tracking-wider text-emerald-800">Kitchen Set</p>
+                        <p class="font-bold text-slate-900 mt-1">Dapur Terbuka Modern</p>
+                    </figcaption>
+                </figure>
+
+                <figure class="group rounded-2xl overflow-hidden bg-slate-100 border border-slate-200">
+                    <div class="aspect-[4/3] overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=900&q=80" alt="Ruang Keluarga" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    </div>
+                    <figcaption class="p-5 bg-white">
+                        <p class="text-xs font-bold uppercase tracking-wider text-emerald-800">Interior</p>
+                        <p class="font-bold text-slate-900 mt-1">Ruang Keluarga Hangat</p>
+                    </figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kontak (Tanpa Nomor HP / WhatsApp) -->
+    <section id="kontak" class="py-20">
+        <div class="max-w-5xl mx-auto px-5 sm:px-8">
+            <div class="bg-white rounded-3xl border border-slate-200 shadow-sm p-8 md:p-12 grid grid-cols-1 lg:grid-cols-12 gap-10">
+                <div class="lg:col-span-5 flex flex-col justify-between space-y-6">
+                    <div>
+                        <span class="text-emerald-800 text-xs font-bold uppercase tracking-widest">Hubungi Tim</span>
+                        <h2 class="text-3xl font-extrabold text-slate-900 mt-2 mb-4">Ceritakan Rencana Renovasi Anda</h2>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Isi formulir singkat di samping untuk menjelaskan kebutuhan ruangan, lokasi kota, dan perkiraan waktu pengerjaan yang diinginkan.
+                        </p>
+                    </div>
+                    <div class="space-y-3 pt-4 border-t border-slate-100 text-sm text-slate-700">
+                        <div class="flex items-center gap-3">
+                            <i data-lucide="mail" class="w-4 h-4 text-emerald-800"></i>
+                            <span>halo@karyahunian.id</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i data-lucide="map-pin" class="w-4 h-4 text-emerald-800"></i>
+                            <span>Jawa Barat & Jabodetabek</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-7">
+                    <form id="consult-form" class="space-y-4">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs font-bold text-slate-700 uppercase tracking-wide mb-1.5">Nama</label>
+                                <input type="text" required placeholder="Nama Anda" class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 focus:bg-white focus:ring-2 focus:ring-emerald-700 focus:border-emerald-700 outline-none text-sm">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-700 uppercase tracking-wide mb-1.5">Email</label>
+                                <input type="email" required placeholder="nama@email.com" class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 focus:bg-white focus:ring-2 focus:ring-emerald-700 focus:border-emerald-700 outline-none text-sm">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-slate-700 uppercase tracking-wide mb-1.5">Fokus Pekerjaan</label>
+                            <select class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 focus:bg-white focus:ring-2 focus:ring-emerald-700 focus:border-emerald-700 outline-none text-sm">
+                                <option>Renovasi Total</option>
+                                <option>Dapur & Kitchen Set</option>
+                                <option>Kamar Mandi</option>
+                                <option>Desain Interior</option>
+                                <option>Penambahan Ruang / Lantai</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-slate-700 uppercase tracking-wide mb-1.5">Detail Singkat</label>
+                            <textarea rows="3" required placeholder="Contoh: Kota, perkiraan luas, dan bagian rumah yang ingin direnovasi..." class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 focus:bg-white focus:ring-2 focus:ring-emerald-700 focus:border-emerald-700 outline-none text-sm"></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-emerald-900 hover:bg-emerald-800 text-white font-semibold py-3.5 rounded-xl transition shadow-sm">
+                            Kirim Permintaan
+                        </button>
+                        <p id="form-feedback" class="hidden text-sm font-medium text-emerald-800 bg-emerald-50 border border-emerald-200 rounded-xl px-4 py-3 text-center">
+                            Terima kasih! Formulir Anda berhasil dicatat (mode pratinjau statis).
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8 border-t border-slate-200/80 text-center text-xs text-slate-500">
+        <div class="max-w-7xl mx-auto px-5">
+            <p>&copy; <span id="year"></span> KaryaHunian — Studio Renovasi & Interior.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript Murni (Tanpa Pelacakan Trafik) -->
+    <script>
+        lucide.createIcons();
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        const toggleBtn = document.getElementById('menu-toggle');
+        const mobileNav = document.getElementById('mobile-nav');
+        toggleBtn.addEventListener('click', () => {
+            mobileNav.classList.toggle('hidden');
+        });
+        mobileNav.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => mobileNav.classList.add('hidden'));
+        });
+
+        const form = document.getElementById('consult-form');
+        const feedback = document.getElementById('form-feedback');
+        form.addEventListener('submit', (e) => {
+            e.preventDefault();
+            feedback.classList.remove('hidden');
+            form.reset();
+        });
+    </script>
+</body>
+</html>
